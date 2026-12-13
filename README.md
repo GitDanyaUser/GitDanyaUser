@@ -13,11 +13,11 @@ I'm interested in programming, exploring new technologies, and building projects
 
 ### ⭐ Featured
 
-<a href="https://gitdanyauser.github.io/Windows10SimulatorDownload/">
+<a href="https://gitdanyauser.github.io/Windows10Simulator/">
   <img src="./Win10_Logo.svg" alt="Windows 10 Logo" width="50" align="center" />
 </a>
 
-**[Windows 10 Simulator](https://gitdanyauser.github.io/Windows10SimulatorDownload/)**
+**[Windows 10 Simulator](https://gitdanyauser.github.io/Windows10Simulator/)**
 
 A simulator inspired by the Windows 10 experience.
 
