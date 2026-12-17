@@ -17,7 +17,7 @@ I'm interested in programming, exploring new technologies, and building projects
   <img src="./Win10_Logo.svg" alt="Windows 10 Logo" width="50" align="center" />
 </a>
 
-**[Simulator Hub](https://gitdanyauser.github.io/WinHub/)**
+**[Simulator Hub](https://gitdanyauser.github.io/SimulatorHub/)**
 
 A hub for all of my simulators
 
