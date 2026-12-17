@@ -19,7 +19,7 @@ I'm interested in programming, exploring new technologies, and building projects
 
 **[Simulator Hub](https://gitdanyauser.github.io/WinHub/)**
 
-A hub for all of my Windows simulators
+A hub for all of my simulators
 
 ---
 
